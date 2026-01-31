@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Владимир Ноздрин — Эксперт по маркетингу, продажам и развитию бизнеса</title>
+  <meta name="description" content="Владимир Ноздрин — предприниматель и бизнес-стратег с опытом с 2011 года. Консультирую по маркетингу, продажам, управлению и масштабированию бизнеса. Свяжитесь через Telegram или WhatsApp.">
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Фавикон -->
+  <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Владимир Ноздрин — Эксперт по маркетингу, продажам и развитию бизнеса" />
+  <meta property="og:description" content="Владимир Ноздрин — предприниматель и бизнес-стратег с опытом с 2011 года. Консультирую по маркетингу, продажам, управлению и масштабированию бизнеса. Свяжитесь через Telegram или WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://7274.ru/" />
+  <meta property="og:image" content="https://7274.ru/photo_2025-08-23_16-54-30.jpg" />
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    /* Анимации появления */
+    .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+    .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+    /* Фоновые круги */
+    .circle { position: absolute; border-radius: 50%; background: radial-gradient(circle at center, rgba(59,130,246,0.3), transparent 70%); mix-blend-mode: multiply; pointer-events: none; animation: float 20s infinite ease-in-out; }
+    @keyframes float { 0%,100%{transform:translateY(0) translateX(0) scale(1);} 50%{transform:translateY(-50px) translateX(30px) scale(1.1);} }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "name": "Владимир Ноздрин",
+      "url": "https://7274.ru/",
+      "image": "https://7274.ru/photo_2025-08-23_16-54-30.jpg",
+      "jobTitle": "Предприниматель, бизнес-стратег, эксперт по маркетингу и продажам",
+      "description": "Предприниматель с опытом с 2011 года, стратег, эксперт в маркетинге, продажах и управлении. Создаю системные компании и помогаю бизнесу расти.",
+      "alumniOf": [
+        {
+          "@type": "EducationalOrganization",
+          "name": "НИ Томский политехнический университет, ИФВТ"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "Бизнес Молодость, ЦЕХ"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "name": "РЕОП, Гребенюк Resulting"
+        }
+      ],
+      "sameAs": [
+        "https://t.me/nozdrinvn",
+        "https://wa.me/79095492034"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "url": "https://7274.ru/",
+      "name": "Владимир Ноздрин — Эксперт по маркетингу, продажам и развитию бизнеса",
+      "description": "Консультации по маркетингу, продажам, управлению и масштабированию бизнеса. Свяжитесь через Telegram или WhatsApp.",
+      "publisher": {
+        "@type": "Person",
+        "name": "Владимир Ноздрин"
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans relative overflow-x-hidden">
+
+  <!-- Фоновые круги -->
+  <div class="circle w-96 h-96 top-20 -left-40"></div>
+  <div class="circle w-72 h-72 bottom-40 right-20"></div>
+  <div class="circle w-80 h-80 top-1/3 left-1/2 -translate-x-1/2 hidden md:block"></div>
+
+<!-- Навигация -->
+<nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-md">
+  <div class="max-w-6xl mx-auto flex justify-between items-center px-6 py-4">
+    <div class="font-bold text-xl">Vladimir Nozdrin</div>
+    
+    <!-- Кнопка для мобильного -->
+    <button id="menu-btn" aria-label="Toggle menu" class="md:hidden text-gray-700 focus:outline-none text-2xl">
+      &#9776;
+    </button>
+    
+    <!-- Меню -->
+    <ul id="menu" 
+        class="hidden flex-col md:flex md:flex-row md:gap-6 absolute md:static top-full left-0 w-full md:w-auto bg-white md:bg-transparent px-6 md:px-0 py-4 md:py-0 shadow-md md:shadow-none transform transition-all duration-300 ease-in-out opacity-0 md:opacity-100 -translate-y-2 md:translate-y-0">
+      <li><a href="#hero" class="block py-2 hover:text-blue-500">Главная</a></li>
+      <li><a href="#expertise" class="block py-2 hover:text-blue-500">Экспертиза</a></li>
+      <li><a href="#projects" class="block py-2 hover:text-blue-500">Проекты</a></li>
+      <li><a href="#skills" class="block py-2 hover:text-blue-500">Навыки</a></li>
+      <li><a href="#education" class="block py-2 hover:text-blue-500">Образование</a></li>
+      <li><a href="#contacts" class="block py-2 hover:text-blue-500">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const sections = document.querySelectorAll("section[id]");
+  const navLinks = document.querySelectorAll("nav a[href^='#']");
+
+  function onScroll() {
+    let scrollPos = window.scrollY + 150; // смещение для "подсветки" чуть раньше
+
+    sections.forEach((section) => {
+      if (
+        scrollPos >= section.offsetTop &&
+        scrollPos < section.offsetTop + section.offsetHeight
+      ) {
+        navLinks.forEach((link) => {
+          link.classList.remove("text-blue-500", "font-bold");
+          if (link.getAttribute("href") === "#" + section.id) {
+            link.classList.add("text-blue-500", "font-bold");
+          }
+        });
+      }
+    });
+  }
+
+  window.addEventListener("scroll", onScroll);
+});
+</script>
+<script>
+  const btn = document.getElementById('menu-btn');
+  const menu = document.getElementById('menu');
+
+  const isDesktop = () => window.matchMedia('(min-width: 768px)').matches;
+
+  const openMenu = () => {
+    menu.classList.remove('hidden', 'opacity-0', '-translate-y-2');
+    menu.classList.add('flex', 'opacity-100', 'translate-y-0');
+    btn.setAttribute('aria-expanded', 'true');
+  };
+
+  const closeMenu = (withAnim = true) => {
+    if (withAnim) {
+      menu.classList.remove('opacity-100', 'translate-y-0');
+      menu.classList.add('opacity-0', '-translate-y-2');
+      setTimeout(() => {
+        menu.classList.add('hidden');
+        menu.classList.remove('flex');
+      }, 300); // тайминг = duration-300
+    } else {
+      menu.classList.add('hidden', 'opacity-0', '-translate-y-2');
+      menu.classList.remove('flex', 'opacity-100', 'translate-y-0');
+    }
+    btn.setAttribute('aria-expanded', 'false');
+  };
+
+  // Открыть/закрыть по бургеру
+  btn.addEventListener('click', () => {
+    const isHidden = menu.classList.contains('hidden');
+    isHidden ? openMenu() : closeMenu();
+  });
+
+  // Закрывать меню при клике на ссылку (только на мобильных)
+  menu.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="#"]');
+    if (!link) return;
+    if (isDesktop()) return; // на десктопе меню не сворачиваем
+    closeMenu();
+  });
+
+  // На всякий случай: при ресайзе с мобилки на десктоп привести к "норме"
+  window.addEventListener('resize', () => {
+    if (isDesktop()) {
+      // На десктопе меню всегда видно без анимации
+      menu.classList.remove('hidden', 'opacity-0', '-translate-y-2');
+      menu.classList.add('flex', 'opacity-100', 'translate-y-0');
+      btn.setAttribute('aria-expanded', 'false');
+    } else {
+      // На мобилке по умолчанию скрываем
+      menu.classList.add('hidden', 'opacity-0', '-translate-y-2');
+      menu.classList.remove('opacity-100', 'translate-y-0');
+    }
+  });
+</script>
+<!-- Hero -->
+<section id="hero" class="min-h-screen flex flex-col justify-center items-center text-center px-6 fade-in relative z-10 pt-24">
+  <img src="/photo_2025-08-23_16-54-30.jpg" alt="Владимир Ноздрин — предприниматель и бизнес-стратег с опытом 2011 года" class="rounded-lg shadow-lg mb-6 hover:scale-105 transition-transform duration-500" style="width: 400px;">
+  
+  <h1 class="text-4xl md:text-5xl font-bold mb-4">Владимир Ноздрин</h1>
+  
+  <p class="text-lg md:text-xl max-w-2xl text-gray-600 mb-4">
+    Предприниматель с опытом с 2011 года, стратег, эксперт в маркетинге, продажах и управлении. Создаю системные компании и помогаю бизнесу расти.
+  </p>
+  <div class="flex flex-col sm:flex-row items-center justify-center gap-4 text-gray-600 mt-4 text-lg md:text-xl">
+  <div class="flex items-center gap-2">
+    <strong>5 отделов продаж</strong>
+  </div>
+  <span class="hidden sm:block">|</span>
+  <div class="flex items-center gap-2">
+    <strong>50+ менеджеров обучено</strong>
+  </div>
+  <span class="hidden sm:block">|</span>
+  <div class="flex items-center gap-2">
+    <strong>проекты на 300+ млн ₽</strong>
+  </div>
+</div>
+  <!-- CTA -->
+  <div class="flex flex-col sm:flex-row gap-4 mt-6 animate-fade-in-up">
+    <a href="https://t.me/nozdrinvn" target="_blank" class="w-full sm:w-auto px-6 py-3 bg-blue-500 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">Telegram</a>
+    <a href="https://wa.me/79095492034" target="_blank" class="w-full sm:w-auto px-6 py-3 bg-green-500 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">WhatsApp</a>
+    <button id="qrButton" class="w-full sm:w-auto px-6 py-3 bg-gray-800 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">Добавить контакт</button>
+  </div>
+</section>
+
+<!-- Добавить анимацию в CSS -->
+<style>
+  @keyframes fade-in-up {
+    0% { opacity: 0; transform: translateY(20px); }
+    100% { opacity: 1; transform: translateY(0); }
+  }
+
+  .animate-fade-in-up {
+    animation: fade-in-up 1s ease-out forwards;
+  }
+</style>
+
+<!-- Экспертиза -->
+<section id="expertise" class="py-20 bg-white px-6 fade-in relative z-10">
+  <h2 class="text-3xl font-bold text-center mb-12">Экспертиза</h2>
+
+  <!-- Верхний ряд: 3 блока -->
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto mb-8">
+    <!-- Маркетинг -->
+    <div class="p-6 bg-gray-100 rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <div class="flex items-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 17l6-6 4 4 8-8" />
+        </svg>
+        <h3 class="text-xl font-semibold">Маркетинг</h3>
+      </div>
+      <p class="text-gray-700 mb-4">Запуск и ведение рекламных кампаний, создание лендингов, упаковка бизнеса, аналитика и стратегия.</p>
+      <ul class="space-y-2 text-gray-700">
+        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Запуск рекламы (50+ кампаний)</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> ROI 150–200%</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Аналитика и стратегия</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span> Упаковка бизнеса для 10 компаний</li>
+      </ul>
+    </div>
+
+    <!-- Продажи -->
+    <div class="p-6 bg-gray-100 rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <div class="flex items-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a4 4 0 00-4-4h-1M9 20H4v-2a4 4 0 014-4h1m6-6V4m0 0L8 8m4-4l4 4" />
+        </svg>
+        <h3 class="text-xl font-semibold">Продажи</h3>
+      </div>
+      <p class="text-gray-700 mb-4">Построение отделов продаж, внедрение скриптов, обучение менеджеров, работа с крупными клиентами.</p>
+      <ul class="space-y-2 text-gray-700">
+        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> 5 отделов продаж построено</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> 50+ менеджеров обучено</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> Увеличение конверсии в продажу x2</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-green-500 rounded-full mr-2"></span> Клиенты на сумму 300 млн ₽</li>
+      </ul>
+    </div>
+
+    <!-- Управление -->
+    <div class="p-6 bg-gray-100 rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <div class="flex items-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-purple-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 3v9.75H3M21 21h-9.75v-9.75H21V21z" />
+        </svg>
+        <h3 class="text-xl font-semibold">Управление</h3>
+      </div>
+      <p class="text-gray-700 mb-4">Создание и оптимизация бизнес-процессов, внедрение CRM (Bitrix24, AmoCRM, 1С), контроль KPI.</p>
+      <ul class="space-y-2 text-gray-700">
+        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span> CRM и автоматизация внедрены в 4 компаниях</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span> Оптимизация процессов снизила издержки до 30%</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-purple-500 rounded-full mr-2"></span> Контроль KPI и отчётность</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Нижний ряд: 2 блока по центру -->
+  <div class="flex flex-col sm:flex-row justify-center gap-8 max-w-4xl mx-auto">
+    <!-- Финансы -->
+    <div class="p-6 bg-gray-100 rounded-2xl shadow hover:shadow-xl transition duration-500 w-full">
+      <div class="flex items-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-amber-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6h6M21 21H9V9H3" />
+        </svg>
+        <h3 class="text-xl font-semibold">Финансы</h3>
+      </div>
+      <p class="text-gray-700 mb-4">Финансовый контроль (ОПИУ и ДДС), анализ рентабельности и оптимизация расходов.</p>
+      <ul class="space-y-2 text-gray-700">
+        <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 rounded-full mr-2"></span> Анализ рентабельности сделок и дебиторки</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 rounded-full mr-2"></span> Внедрение финансового KPI</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-amber-500 rounded-full mr-2"></span> Оптимизация расходов на маркетинг +25% эффективности</li>
+      </ul>
+    </div>
+
+    <!-- Стратегия -->
+    <div class="p-6 bg-gray-100 rounded-2xl shadow hover:shadow-xl transition duration-500 w-full">
+      <div class="flex items-center mb-4">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-red-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 20l9-16H3l9 16z" />
+        </svg>
+        <h3 class="text-xl font-semibold">Стратегия</h3>
+      </div>
+      <p class="text-gray-700 mb-4">Постановка целей, приоритетов и долгосрочное, разработка стратегии масштабирования бизнеса с учётом оборота и ресурсов.</p>
+      <ul class="space-y-2 text-gray-700">
+        <li class="flex items-center"><span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Определение KPI для каждого направления бизнеса</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Разработка пошагового плана масштабирования</li>
+        <li class="flex items-center"><span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span> Анализ сильных и слабых сторон компании</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- Проекты / Таймлайн -->
+<section id="projects" class="py-20 bg-gray-50 px-6 fade-in relative z-10">
+  <h2 class="text-3xl font-bold text-center mb-12">Проекты / Опыт</h2>
+  <div class="max-w-4xl mx-auto relative">
+    <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-blue-500 h-full"></div>
+    <div class="space-y-12">
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 ml-auto">
+          <h3 class="text-xl font-semibold">2011–2015</h3>
+          <p>Маркетинг, разработка сайтов, CPA. Создал более 20 сайтов, запустил 50+ рекламных кампаний, первые продажи клиентов выросли на 200%.</p>
+        </div>
+        <div class="absolute -left-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 mr-auto">
+          <h3 class="text-xl font-semibold">2013–2015</h3>
+          <p>Интернет-магазин одежды из Южной Кореи — поиск и проверка 10+ поставщиков, переговоры в Корее, пробные закупки. Продажи онлайн выросли с 0 до 100+ заказов/мес.</p>
+        </div>
+        <div class="absolute -right-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 ml-auto">
+          <h3 class="text-xl font-semibold">2015–2024</h3>
+          <p>Оптовая продажа строительных материалов. Управление командой до 10 человек, оборот до 30 млн ₽/мес. Внедрение CRM, регламентов продаж, рост рентабельности на 25%.</p>
+        </div>
+        <div class="absolute -left-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 mr-auto">
+          <h3 class="text-xl font-semibold">2018–2020</h3>
+          <p>Логистическая компания — оптимизация процессов, внедрение KPI, автоматизация отчетности. Увеличил клиентскую базу на 40%, повысил эффективность работы команды.</p>
+        </div>
+        <div class="absolute -right-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 ml-auto">
+          <h3 class="text-xl font-semibold">2019–2022</h3>
+          <p>Онлайн-магазин товаров для животных — построение продаж, брендирование, маркетинг. Увеличил оборот до 3 млн ₽/мес, расширил ассортимент до 500 SKU, привлёк 10 000+ постоянных клиентов.</p>
+        </div>
+        <div class="absolute -left-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 mr-auto">
+          <h3 class="text-xl font-semibold">2024–2025</h3>
+          <p>Коммерческий директор / РОП по продаже пиломатериалов — рост конверсии в продажу на 100%, внедрение скриптов, автоматизации, аналитики, контроль KPI, обучение команды, увеличение рентабельности.</p>
+        </div>
+        <div class="absolute -right-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+      <div class="relative fade-in">
+        <div class="bg-white p-6 rounded-2xl shadow hover:shadow-xl transition duration-500 w-2/3 ml-auto">
+          <h3 class="text-xl font-semibold">2025 – настоящее время</h3>
+          <p>ТД АКРОН Техникс. Построение процессов отдела продаж и команды.</p>
+        </div>
+        <div class="absolute -left-6 top-6 w-4 h-4 bg-blue-500 rounded-full"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Навыки -->
+<section id="skills" class="py-20 bg-white px-6 fade-in relative z-10">
+  <h2 class="text-3xl font-bold text-center mb-12">Что я умею и реально делал</h2>
+  <div class="max-w-6xl mx-auto space-y-8">
+
+    <!-- Продажи -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-green-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h4l3 6h8" />
+        </svg>
+        Продажи
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-green-100 transition">Построение отделов продаж</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-green-100 transition">Скрипты и регламенты</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-green-100 transition">Работа с крупными клиентами</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-green-100 transition">Разработка и контроль KPI</span>
+      </div>
+    </div>
+
+    <!-- Обучение и развитие команды -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-blue-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 14l9-5-9-5-9 5 9 5z" />
+        </svg>
+        Обучение и развитие
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-blue-100 transition">Обучение и наставничество</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-blue-100 transition">Разработка систем адаптации</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-blue-100 transition">Разработка тренингов</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-blue-100 transition">Адаптация новых сотрудников</span>
+      </div>
+    </div>
+
+    <!-- Управление и процессы -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-purple-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h13v6H9z" />
+        </svg>
+        Управление и процессы
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-purple-100 transition">Создание бизнес-процессов</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-purple-100 transition">Внедрение CRM и 1С</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-purple-100 transition">Оптимизация процессов</span>
+      </div>
+    </div>
+
+    <!-- Финансы и аналитика -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-amber-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v8m4-4H8" />
+        </svg>
+        Финансы и аналитика
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-amber-100 transition">Финансовая аналитика (ОПИУ, ДДС)</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-amber-100 transition">Рентабельность сделок и дебиторка</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-amber-100 transition">Внедрение финансового KPI</span>
+      </div>
+    </div>
+
+    <!-- Digital и маркетинг -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-red-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        Digital и маркетинг
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Bitrix24, AmoCRM</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Яндекс Директ / Google Ads</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Таргетированная реклама</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Упаковка бизнеса</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Разработка сайтов</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-red-100 transition">Внедрение ИИ</span>
+      </div>
+    </div>
+
+    <!-- Партнёрства и проекты -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-teal-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+        </svg>
+        Партнёрства и проекты
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-teal-100 transition">Развитие партнёрств</span>
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-teal-100 transition">Проектное управление</span>
+      </div>
+    </div>
+
+    <!-- Стройка и недвижимость -->
+    <div class="bg-gray-50 p-6 rounded-2xl shadow">
+      <h3 class="text-xl font-semibold mb-4 flex items-center">
+        <svg class="h-6 w-6 text-yellow-500 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9l9-7 9 7v11a2 2 0 01-2 2h-4v-6h-6v6H5a2 2 0 01-2-2V9z" />
+        </svg>
+        Стройка и недвижимость
+      </h3>
+      <div class="flex flex-wrap gap-4">
+        <span class="px-4 py-2 bg-white rounded-full shadow hover:bg-yellow-100 transition">Строительство домов A-frame</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Обучение / Образование -->
+<section id="education" class="py-20 bg-gray-50 px-6 fade-in relative z-10">
+  <h2 class="text-3xl font-bold text-center mb-12">Образование</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+    
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <h3 class="text-xl font-semibold mb-2">НИ Томский политехнический университет, ИФВТ</h3>
+      <p class="text-gray-600">2007 - 2013 — Базовое образование, фундаментальные знания, участие в студенческих проектах и первых командных кейсах.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <h3 class="text-xl font-semibold mb-2">Бизнес Молодость, ЦЕХ</h3>
+      <p class="text-gray-600">2018 — Развитие предпринимательских навыков и стратегий роста, серьезное усиление собственных проектов, маркетинг и продажи.</p>
+    </div>
+
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition duration-500">
+      <h3 class="text-xl font-semibold mb-2">РЕОП, Гребенюк Resulting</h3>
+      <p class="text-gray-600">2024 — Продвинутые практики управления отделами продаж, внедрение KPI и скриптов, рост эффективности команды.</p>
+    </div>
+
+  </div>
+
+  <p class="max-w-3xl mx-auto text-center text-gray-700 mt-12">
+    Образование и непрерывное развитие дают основу для уверенного бизнеса и эффективного управления.
+  </p>
+</section>
+
+
+<!-- Личное -->
+<section class="py-20 bg-gradient-to-r from-blue-500 to-blue-600 text-white text-center fade-in relative z-10">
+  <h2 class="text-3xl font-bold mb-12">Личное</h2>
+  
+  <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8">
+    
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">7 000+ км</div>
+      <div class="text-lg">Бег с 2017 года</div>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">~500 км/мес</div>
+      <div class="text-lg">Велосипед</div>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">15 стран</div>
+      <div class="text-lg">Путешествия за 5 лет</div>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">2 дома</div>
+      <div class="text-lg">Построены в стиле A-frame и проданы</div>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">3 квартиры</div>
+      <div class="text-lg">Куплены и отремонтированы своими руками</div>
+    </div>
+
+    <div class="flex flex-col items-center text-center">
+      <div class="text-4xl font-extrabold mb-2">Семья</div>
+      <div class="text-lg">Женат, растим дочь — главный источник энергии.</div>
+    </div>
+  </div>
+
+    <p class="max-w-2xl mx-auto text-white text-lg mt-12 px-4 sm:px-6">
+      Баланс между бизнесом и личной жизнью даёт энергию для новых проектов. 
+      Люблю трейдинг, строительство и путешествия. И да, Range Rover — про надёжность и стиль.
+    </p>
+</section>
+
+
+  <!-- Контакты -->
+  <section id="contacts" class="py-20 bg-white px-6 text-center fade-in relative z-10">
+    <h2 class="text-3xl font-bold mb-6">Хотите обсудить проект?</h2>
+    <p class="text-gray-600 mb-6">Буду рад новым знакомствам, партнёрствам и интересным возможностям.</p>
+    <div class="flex justify-center gap-6">
+      <a href="https://t.me/nozdrinvn" target="_blank" class="px-6 py-3 bg-blue-500 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">Telegram</a>
+      <a href="https://wa.me/79095492034" target="_blank" class="px-6 py-3 bg-green-500 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">WhatsApp</a>
+      <a href="mailto:nozdrinvn@ya.ru" class="px-6 py-3 bg-gray-800 text-white rounded-xl shadow hover:scale-105 transition-transform duration-500">Email</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-6 bg-gray-100 text-center text-gray-500 text-sm fade-in relative z-10">
+    © 2026
+  </footer>
+
+  <script>
+    // Скролл-анимации
+    const faders = document.querySelectorAll('.fade-in');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(fader => observer.observe(fader));
+  </script>
+  
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=103871711', 'ym');
+
+    ym(103871711, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/103871711" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+<!-- Модальное окно с QR-кодом -->
+<div id="qrModal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center hidden z-50">
+  <div class="bg-white p-6 rounded-xl shadow-lg flex flex-col items-center w-80">
+    <button id="closeModal" class="absolute top-2 right-2 text-gray-500 hover:text-gray-800 text-2xl">&times;</button>
+    <h3 class="text-lg font-semibold mb-4 text-center w-full">Сканируйте QR для добавления контакта</h3>
+    <img src="/qr-code.png" alt="QR-код для контакта" class="w-full h-auto mb-4">
+  </div>
+</div>
+
+<script>
+  const qrButton = document.getElementById('qrButton');
+  const qrModal = document.getElementById('qrModal');
+  const closeModal = document.getElementById('closeModal');
+
+  qrButton.addEventListener('click', () => {
+    qrModal.classList.remove('hidden');
+  });
+
+  closeModal.addEventListener('click', () => {
+    qrModal.classList.add('hidden');
+  });
+
+  qrModal.addEventListener('click', (e) => {
+    if(e.target === qrModal) qrModal.classList.add('hidden');
+  });
+</script>
+
+</body>
+</html>

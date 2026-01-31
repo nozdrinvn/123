@@ -1,0 +1,26 @@
+# robots.txt для 7274.ru
+
+# Правила для всех поисковиков
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /assets/
+Disallow: /scripts/
+Allow: /
+
+# Правила для Googlebot
+User-agent: Googlebot
+Disallow: /private/
+Disallow: /tmp/
+Allow: /
+
+# Правила для Yandex
+User-agent: Yandex
+Disallow: /private/
+Disallow: /tmp/
+Allow: /
+
+# Ссылка на карту сайта
+Sitemap: https://7274.ru/sitemap.xml
